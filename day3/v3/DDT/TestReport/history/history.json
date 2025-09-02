@@ -1,0 +1,40 @@
+{
+  "083db103982b20884f003067c9f6932d" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "6b69150c40d25578",
+      "status" : "passed",
+      "time" : {
+        "start" : 1755693458782,
+        "stop" : 1755693459596,
+        "duration" : 814
+      }
+    } ]
+  },
+  "4676248f871cf4777c5510f22309e6fe" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "c7a640cab4f19341",
+      "status" : "passed",
+      "time" : {
+        "start" : 1755693458264,
+        "stop" : 1755693458780,
+        "duration" : 516
+      }
+    } ]
+  }
+}

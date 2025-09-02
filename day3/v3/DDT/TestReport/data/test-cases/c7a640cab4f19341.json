@@ -1,0 +1,57 @@
+{
+  "uid" : "c7a640cab4f19341",
+  "name" : "test_excel[case_info0]",
+  "fullName" : "Test_framework#test_excel",
+  "historyId" : "4676248f871cf4777c5510f22309e6fe",
+  "time" : {
+    "start" : 1755693458264,
+    "stop" : 1755693458780,
+    "duration" : 516
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "suite",
+    "value" : "Test_framework"
+  }, {
+    "name" : "host",
+    "value" : "Kori"
+  }, {
+    "name" : "thread",
+    "value" : "17872-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "Test_framework"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case_info",
+    "value" : "{'描述': '用户登录', '用例编号': 'hc_shop_api_001', '接口URL': 'http://shop-xo.hctestedu.com/index.php?s=api/user/login', '请求方式': 'post', 'URL参数': '{    \"application\":\"app\",    \"application_client_type\": \"weixin\",\\n}', '表单参数': '', 'JSON参数': ' { \"accounts\":\"huace_xm\",\"pwd\": 123456,\\n\"type\":\"username\"\\n}', '预期状态码': 200.0, '预期返回内容': '', '备注': '', '提取参数': 'token', '需要参数': ''}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "c7a640cab4f19341.json",
+  "parameterValues" : [ "{'描述': '用户登录', '用例编号': 'hc_shop_api_001', '接口URL': 'http://shop-xo.hctestedu.com/index.php?s=api/user/login', '请求方式': 'post', 'URL参数': '{    \"application\":\"app\",    \"application_client_type\": \"weixin\",\\n}', '表单参数': '', 'JSON参数': ' { \"accounts\":\"huace_xm\",\"pwd\": 123456,\\n\"type\":\"username\"\\n}', '预期状态码': 200.0, '预期返回内容': '', '备注': '', '提取参数': 'token', '需要参数': ''}" ]
+}

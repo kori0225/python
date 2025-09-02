@@ -1,0 +1,21 @@
+[ {
+  "uid" : "6b69150c40d25578",
+  "name" : "test_excel[case_info1]",
+  "time" : {
+    "start" : 1755693458782,
+    "stop" : 1755693459596,
+    "duration" : 814
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "c7a640cab4f19341",
+  "name" : "test_excel[case_info0]",
+  "time" : {
+    "start" : 1755693458264,
+    "stop" : 1755693458780,
+    "duration" : 516
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]
